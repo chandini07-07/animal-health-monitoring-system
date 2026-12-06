@@ -1,4 +1,4 @@
-# 🐾 Pet Health Prediction & Recommendation System
+# 🐾 Animal Health Prediction & Recommendation System
 
 An AI-powered Pet Health Analysis System that predicts potential health risks in pets based on symptoms, demographic information, and behavioral indicators. The platform combines Machine Learning predictions with an agent-based reasoning pipeline to provide health assessments and actionable recommendations for pet owners.
 
@@ -7,8 +7,8 @@ An AI-powered Pet Health Analysis System that predicts potential health risks in
 ## 🚀 Features
 
 ### Health Risk Prediction
-- Predicts potential pet health conditions using a trained Machine Learning model.
-- Supports multiple pet types and health indicators.
+- Predicts potential Animal health conditions using a trained Machine Learning model.
+- Supports multiple Animal types and health indicators.
 - Generates confidence-based predictions.
 
 ### Agent-Based Analysis
@@ -19,7 +19,7 @@ An AI-powered Pet Health Analysis System that predicts potential health risks in
 
 ### Interactive Web Interface
 - User-friendly Flask web application.
-- Responsive UI for pet health assessments.
+- Responsive UI for Animal health assessments.
 - Real-time prediction results.
 
 ### Knowledge-Based Recommendations
@@ -38,7 +38,7 @@ User Input
 Flask Web Application
     │
     ▼
-Pet Health Agent
+Animal Health Agent
     │
     ├── Symptom Extraction
     ├── Risk Assessment
@@ -82,7 +82,7 @@ Recommendations & Insights
 ## 📂 Project Structure
 
 ```text
-pet_health/
+Animal_health/
 │
 ├── app.py
 ├── pet_health_research_model.pkl
