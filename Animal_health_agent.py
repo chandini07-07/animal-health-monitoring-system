@@ -37,10 +37,10 @@ SYMPTOM_MAP = {
 }
 
 
-class PetHealthAgent:
+class AnimalHealthAgent:
     """Autonomous multi-tool agent for veterinary disease prediction."""
 
-    AGENT_NAME = "PetHealthAI Agent"
+    AGENT_NAME = "AnimalHealthAI Agent"
     AGENT_VERSION = "1.0"
 
     def __init__(self, model, label_encoder):
